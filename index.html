@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kamel Abdalla portfolio</title>
+<meta name="claude:search" content="Personal portfolio of Kamel Abdalla, SOC analyst and AI engineer. A switch tailors it for security or AI roles. It covers OnyxNode with a playable sample alert, experience, projects, skills linked to proof, and credentials. Dark black and red design.">
+<meta name="description" content="Kamel Abdalla, SOC analyst and AI engineer. Founder of OnyxNode, an AI-powered SOC alert investigation platform.">
+<meta property="og:title" content="Kamel Abdalla, SOC analyst and AI engineer">
+<meta property="og:description" content="Founder of OnyxNode, an AI-powered SOC alert investigation platform.">
+<link rel="icon" type="image/png" href="assets/mark.png">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-lens="all">
+
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><img src="assets/mark.png" alt="">Kamel Abdalla</a>
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#onyxnode">OnyxNode</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#credentials">Credentials</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+
+<!-- HOME -->
+<section class="view" data-view="home">
+  <div class="hero">
+    <div>
+      <h1 tabindex="-1">Kamel Abdalla</h1>
+      <div class="lens" role="group" aria-label="Tailor this portfolio">
+        <button type="button" data-set-lens="all">Everything</button>
+        <button type="button" data-set-lens="soc">SOC analyst</button>
+        <button type="button" data-set-lens="ai">AI engineer</button>
+      </div>
+      <div class="swap">
+        <div data-for="all">
+          <p class="claim">I work the alerts, and I build the AI that helps explain them.</p>
+          <p class="muted">SOC analyst and AI engineer from Damietta, Egypt. SOC Tier 1 experience, a Computer Science (AI) background from Mansoura University, and founder of OnyxNode.</p>
+        </div>
+        <div data-for="soc">
+          <p class="claim">I triage alerts, trace indicators and automate blue team work.</p>
+          <p class="muted">SOC Analyst, Tier 1. Hands-on SIEM monitoring (QRadar and ELK), threat analysis and incident response. I use log analysis, vulnerability management and threat intelligence to reduce enterprise risk and strengthen security posture. CCNA and Security+ certified, with deep knowledge of CySA+ objectives.</p>
+        </div>
+        <div data-for="ai">
+          <p class="claim">I build vision and language systems, from dataset to API.</p>
+          <p class="muted">Computer Vision and AI Engineer. Deep learning, CNNs and AI applications with TensorFlow, OpenCV, FastAPI and MLOps practices. Traffic sign detection, RAG chat and anomaly detection, built on problem solving, scalable AI pipelines and secure system design.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn red" href="#onyxnode">See OnyxNode</a>
+        <a class="btn" href="#projects">See projects</a>
+      </div>
+    </div>
+    <a class="cube" href="#onyxnode" aria-label="Open OnyxNode">
+      <span class="tilt"><img src="assets/logo.webp" width="837" height="987" alt="OnyxNode mark: a black armored hexagonal cube with a glowing red core"></span>
+      <span class="hint">Open the core: OnyxNode</span>
+    </a>
+  </div>
+
+  <div class="swap proof">
+    <div data-for="all">
+      <button type="button" data-go="experience" data-item="itlegend"><b>100+</b><span>alerts a day triaged</span></button>
+      <button type="button" data-go="projects" data-item="roadvision"><b>97.9%</b><span>traffic sign accuracy</span></button>
+      <button type="button" data-go="projects" data-item="sentinel"><b>1,000+</b><span>log events a day in my SIEM</span></button>
+      <button type="button" data-go="projects" data-item="wanis"><b>10</b><span>person team led</span></button>
+    </div>
+    <div data-for="soc">
+      <button type="button" data-go="experience" data-item="itlegend"><b>100+</b><span>alerts a day triaged</span></button>
+      <button type="button" data-go="experience" data-item="itlegend"><b>20%</b><span>better mean time to detect</span></button>
+      <button type="button" data-go="experience" data-item="itlegend"><b>15%</b><span>fewer false positives</span></button>
+      <button type="button" data-go="projects" data-item="sentinel"><b>&lt;5 s</b><span>to identify known malware</span></button>
+    </div>
+    <div data-for="ai">
+      <button type="button" data-go="projects" data-item="roadvision"><b>97.9%</b><span>accuracy on GTSRB</span></button>
+      <button type="button" data-go="projects" data-item="roadvision"><b>50K+</b><span>traffic sign images</span></button>
+      <button type="button" data-go="projects" data-item="fashion"><b>70,000</b><span>images in Fashion MNIST</span></button>
+      <button type="button" data-go="projects" data-item="wanis"><b>10</b><span>person team led on Wanis</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ONYXNODE -->
+<section class="view" data-view="onyxnode">
+  <div class="ox-head">
+    <img src="assets/logo.webp" width="837" height="987" alt="">
+    <div>
+      <h1 tabindex="-1">OnyxNode</h1>
+      <p class="kind">AI-driven security alert investigation and enrichment platform</p>
+    </div>
+    <p class="status">Founder and builder. In active development.</p>
+  </div>
+  <div class="ox-body">
+    <div>
+      <p class="lead">It automates the early stages of SOC alert investigation, turning raw SIEM alerts into structured, context-rich cases so analysts decide faster with less fatigue.</p>
+      <ul class="hexlist">
+        <li><b>Ingest and enrich.</b> Automated SIEM alert pipeline, IOC reputation analysis, VirusTotal, AbuseIPDB and GeoIP.</li>
+        <li><b>Reason.</b> Evidence correlation, MITRE ATT&amp;CK mapping, AI-assisted investigation guidance.</li>
+        <li><b>Record.</b> Incident documentation, audit trail, Elasticsearch search, Kibana dashboards.</li>
+        <li><b>On-premises first.</b> Local inference with Ollama or vLLM (OpenAI optional), Wazuh first, English and Arabic summaries.</li>
+        <li><b>Engineered to scale.</b> Multi-tenant, modular, asynchronous, microservice-inspired backend.</li>
+      </ul>
+      <ul class="chips">
+        <li>Python</li><li>FastAPI</li><li>RabbitMQ</li><li>Redis</li><li>PostgreSQL</li><li>Elasticsearch</li><li>Kibana</li><li>Docker</li><li>REST APIs</li><li>VirusTotal</li><li>AbuseIPDB</li><li>MITRE ATT&amp;CK</li>
+      </ul>
+    </div>
+
+    <div class="panel"><div>
+      <div class="flow-head">
+        <div><h2>Follow one alert</h2><p class="small muted">Sample data with made-up values.</p></div>
+        <button class="btn red small" id="play" type="button">Play</button>
+      </div>
+      <div class="steps" role="tablist" aria-label="Pipeline stages">
+        <button type="button" role="tab" id="t1" aria-controls="s1"><i>1</i>Ingest</button>
+        <button type="button" role="tab" id="t2" aria-controls="s2"><i>2</i>Enrich</button>
+        <button type="button" role="tab" id="t3" aria-controls="s3"><i>3</i>Correlate</button>
+        <button type="button" role="tab" id="t4" aria-controls="s4"><i>4</i>Map</button>
+        <button type="button" role="tab" id="t5" aria-controls="s5"><i>5</i>Guide</button>
+        <button type="button" role="tab" id="t6" aria-controls="s6"><i>6</i>Record</button>
+      </div>
+      <div class="stages">
+        <div class="stage" role="tabpanel" id="s1" aria-labelledby="t1"><p>FastAPI ingestion, queued on RabbitMQ</p>
+<pre>wazuh rule 5763, level 10
+sshd brute force, auth failed
+src  <b>203.0.113.45</b>
+host web-01</pre></div>
+        <div class="stage" role="tabpanel" id="s2" aria-labelledby="t2"><p>Threat intelligence enrichment</p>
+<pre>AbuseIPDB  <b>confidence 92/100</b>
+VirusTotal <b>9 vendors flag it</b>
+GeoIP      unusual login region</pre></div>
+        <div class="stage" role="tabpanel" id="s3" aria-labelledby="t3"><p>Related events become one story</p>
+<pre>38 failed logins in 4 minutes
+then <b>1 successful login</b>
+same source, same account</pre></div>
+        <div class="stage" role="tabpanel" id="s4" aria-labelledby="t4"><p>MITRE ATT&amp;CK mapping</p>
+<pre><b>T1110</b> Brute Force
+<b>T1078</b> Valid Accounts</pre></div>
+        <div class="stage" role="tabpanel" id="s5" aria-labelledby="t5"><p>LLM reasoning worker</p>
+<pre>priority <b>high</b>
+1. confirm the login with the owner
+2. reset the credential
+3. block the source</pre><p class="ar" lang="ar" dir="rtl">تسجيل دخول ناجح بعد محاولات تخمين متكررة.</p></div>
+        <div class="stage" role="tabpanel" id="s6" aria-labelledby="t6"><p>PostgreSQL, Elasticsearch, Kibana</p>
+<pre>case opened with evidence
+audit trail saved
+indexed for search and dashboards</pre></div>
+      </div>
+    </div></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="view" data-view="experience">
+  <h1 class="title" tabindex="-1">Experience</h1>
+  <div class="md" data-md="experience">
+    <div class="md-list">
+      <button type="button" data-pick="itlegend"><b>SOC Tier 1 Engineer</b><span>IT Legend, Sep 2024 to Feb 2025</span></button>
+      <button type="button" data-pick="nti"><b>CyberOps Trainee</b><span>National Telecommunication Institute, Sep 2024</span></button>
+      <button type="button" data-pick="iti"><b>Cybersecurity Trainee</b><span>Information Technology Institute, Aug 2024</span></button>
+    </div>
+    <div class="panel"><div>
+      <article data-panel="itlegend">
+        <h2>SOC Tier 1 Engineer</h2><p class="org">IT Legend, hybrid, Sep 2024 to Feb 2025</p>
+        <ul class="hexlist">
+          <li>Monitored security events in QRadar, analyzing <b>100+ daily alerts</b> to detect and triage threats, with a <b>20% improvement</b> in mean time to detect.</li>
+          <li>Ran initial incident analysis and documented <b>50+ escalated cases</b>, with <b>100% compliance</b> with internal SLAs.</li>
+          <li>Used threat intelligence to identify IOCs and refine <b>5+ correlation rules</b>, reducing false positives by <b>15%</b>.</li>
+          <li>Used log analysis and endpoint protection tools to streamline SOC workflows, for faster hand-offs to Tier 2.</li>
+        </ul>
+      </article>
+      <article data-panel="nti">
+        <h2>CyberOps Trainee</h2><p class="org">National Telecommunication Institute, Mansoura, Sep 2024, 120 hours</p>
+        <ul class="hexlist">
+          <li>Completed <b>20+ practical labs</b> on cryptography and network protocols, with a high proficiency score in final technical evaluations.</li>
+          <li>Ran vulnerability assessments and penetration tests with industry tools in simulated enterprise environments, documenting <b>15+ critical vulnerabilities</b> and recommending mitigations.</li>
+        </ul>
+      </article>
+      <article data-panel="iti">
+        <h2>Cybersecurity Trainee</h2><p class="org">Information Technology Institute, Mansoura, Aug 2024, 80 hours</p>
+        <ul class="hexlist">
+          <li>Configured secure network architectures with access control lists and encryption protocols to reduce unauthorized access risk.</li>
+          <li>Managed Active Directory and Group Policy, deploying <b>10+ virtual machines</b> in VMware to test security baselines.</li>
+        </ul>
+      </article>
+    </div></div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="view" data-view="projects">
+  <div class="title-row">
+    <h1 class="title" tabindex="-1">Projects</h1>
+    <div class="filter" role="group" aria-label="Filter projects">
+      <button type="button" data-filter="all">All</button>
+      <button type="button" data-filter="security">Security</button>
+      <button type="button" data-filter="ai">AI</button>
+    </div>
+  </div>
+  <div class="md" data-md="projects">
+    <div class="md-list">
+      <button type="button" data-pick="sentinel" data-kind="security"><b>Intelligent Sentinel</b><span>Custom SIEM and threat detection</span></button>
+      <button type="button" data-pick="wanis" data-kind="ai"><b>Wanis</b><span>Student smart assistant, graduation project</span></button>
+      <button type="button" data-pick="roadvision" data-kind="ai"><b>RoadVision</b><span>Traffic sign detection</span></button>
+      <button type="button" data-pick="sniffer" data-kind="security"><b>Network sniffer</b><span>Packet inspection and auditing</span></button>
+      <button type="button" data-pick="fashion" data-kind="ai"><b>Fashion MNIST</b><span>Deep learning classifier</span></button>
+    </div>
+    <div class="panel"><div>
+      <article data-panel="sentinel">
+        <h2>Intelligent Sentinel</h2><p class="org">Intelligent SIEM and threat detection system</p>
+        <ul class="hexlist">
+          <li>Scalable, open-source endpoint monitoring that processes <b>1,000+ log events a day</b>, with real-time ELK dashboards.</li>
+          <li>Z-score behavioral anomaly detection for signature-less threats, reducing alert fatigue by <b>25%</b> by filtering normal CPU and memory noise.</li>
+          <li>VirusTotal integration cut time to identify known malware hashes from minutes to <b>under 5 seconds</b>.</li>
+          <li>Multi-stage attacks visualized in Kibana; detection validated against WannaCry emulation and mapped to <b>10+ MITRE ATT&amp;CK techniques</b>.</li>
+        </ul>
+        <p class="tools">Python (asyncio, psutil), ELK Stack, REST APIs, data pipelines</p>
+        <a class="btn small" href="https://github.com/kamelAbdAlla/Intelligent-SIEM-System">View code on GitHub</a>
+      </article>
+      <article data-panel="wanis">
+        <h2>Wanis, student smart assistant</h2><p class="org">Graduation project</p>
+        <ul class="hexlist">
+          <li>Led a <b>10-member team</b> to build an AI university platform.</li>
+          <li>RAG-based conversational chatbot.</li>
+          <li>Hybrid recommendation system and smart course scheduler.</li>
+        </ul>
+        <p class="tools">Python, FastAPI, RAG, NLP, LLMs, CP-SAT solvers</p>
+        <a class="btn small" href="https://colab.research.google.com/drive/1amzgYZ-usSQ46fiG6ZAGzpwebEWtXxXw">Open in Colab</a>
+      </article>
+      <article data-panel="roadvision">
+        <h2>RoadVision</h2><p class="org">Traffic sign detection system</p>
+        <ul class="hexlist">
+          <li>Custom CNN reaching <b>97.9% accuracy</b> on the GTSRB dataset of <b>50K+ images</b>.</li>
+          <li>Advanced data augmentation and class balancing.</li>
+        </ul>
+        <p class="tools">Python, TensorFlow, Keras, OpenCV, Pandas, NumPy</p>
+        <a class="btn small" href="https://colab.research.google.com/drive/1z_0Di7jBBDUucGhSveovja3gdnivEgLG?usp=sharing">Open in Colab</a>
+      </article>
+      <article data-panel="sniffer">
+        <h2>Network sniffer</h2><p class="org">Security auditing and protocol analysis on local interfaces</p>
+        <ul class="hexlist">
+          <li>Real-time packet inspection written in Python.</li>
+          <li>Automated parsing extracts URLs and detects clear-text login credentials, making protocol vulnerabilities <b>40% more efficient</b> to identify.</li>
+          <li>Custom filters capture specific HTTP traffic, cutting data overhead and focusing on high-risk request headers.</li>
+        </ul>
+        <p class="tools">Python, Scapy</p>
+        <a class="btn small" href="https://github.com/kamelAbdAlla/Network_Sniffer">View code on GitHub</a>
+      </article>
+      <article data-panel="fashion">
+        <h2>Fashion MNIST classifier</h2><p class="org">Deep learning, end to end</p>
+        <ul class="hexlist">
+          <li>Built and optimized a neural network to classify <b>70,000 images</b>.</li>
+          <li>Complete workflow from data preparation to evaluation.</li>
+        </ul>
+        <p class="tools">Python, TensorFlow, Keras, Matplotlib, NumPy</p>
+        <a class="btn small" href="https://colab.research.google.com/drive/1YUNSss7Ft_FhKVzNOWXbbA7Gp0rcY0Es?usp=sharing">Open in Colab</a>
+      </article>
+    </div></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="view" data-view="skills">
+  <h1 class="title" tabindex="-1">Skills, with proof</h1>
+  <div class="skill-layout">
+    <div class="skill-groups">
+      <div class="group g-sec"><h2>Security operations</h2>
+        <button type="button" data-proof="sentinel">SIEM management</button>
+        <button type="button" data-proof="itlegend">QRadar</button>
+        <button type="button" data-proof="sentinel">ELK Stack</button>
+        <button type="button" data-proof="itlegend">Log analysis</button>
+        <button type="button" data-proof="itlegend">Incident response</button>
+        <button type="button" data-proof="onyx itlegend sentinel">Threat intelligence</button>
+        <button type="button" data-proof="nti">Vulnerability assessment</button>
+      </div>
+      <div class="group g-ai"><h2>AI and computer vision</h2>
+        <button type="button" data-proof="roadvision fashion cnn">Deep learning</button>
+        <button type="button" data-proof="roadvision cnn">CNNs</button>
+        <button type="button" data-proof="roadvision cnn">Computer vision</button>
+        <button type="button" data-proof="roadvision fashion">Image classification</button>
+        <button type="button" data-proof="cnn">Object detection</button>
+        <button type="button" data-proof="wanis">NLP</button>
+        <button type="button" data-proof="wanis langchain">RAG</button>
+      </div>
+      <div class="group g-ai"><h2>Frameworks and libraries</h2>
+        <button type="button" data-proof="roadvision fashion">TensorFlow</button>
+        <button type="button" data-proof="roadvision fashion">Keras</button>
+        <button type="button" data-proof="roadvision">OpenCV</button>
+        <button type="button" data-proof="onyx wanis fastapi">FastAPI</button>
+        <button type="button" data-proof="roadvision">Pandas</button>
+        <button type="button" data-proof="roadvision fashion">NumPy</button>
+        <button type="button" data-proof="fashion">Matplotlib</button>
+        <button type="button" data-proof="sniffer">Scapy</button>
+      </div>
+      <div class="group"><h2>Programming and systems</h2>
+        <button type="button" data-proof="onyx sentinel wanis roadvision sniffer fashion">Python</button>
+        <span>C#</span><span>Bash scripting</span><span>Linux administration</span>
+        <button type="button" data-proof="iti">Active Directory</button>
+      </div>
+      <div class="group"><h2>MLOps, tools and platforms</h2>
+        <button type="button" data-proof="onyx">Docker</button>
+        <button type="button" data-proof="onyx sentinel">REST APIs</button>
+        <button type="button" data-proof="onyx sentinel">Elasticsearch</button>
+        <button type="button" data-proof="onyx sentinel">Kibana</button>
+        <button type="button" data-proof="mlops">MLOps</button>
+        <button type="button" data-proof="iti">VMware</button>
+        <span>Git</span><span>Wireshark</span><span>Jira</span>
+      </div>
+      <div class="group"><h2>Networking</h2>
+        <button type="button" data-proof="iti">Network design</button>
+        <span>TCP/IP</span><span>Cisco Packet Tracer</span>
+      </div>
+    </div>
+    <aside class="panel"><div aria-live="polite">
+      <h2 id="proof-title">Pick a skill</h2>
+      <p class="small muted">Outlined skills link to where I used or studied them.</p>
+      <ul id="proof-list"></ul>
+    </div></aside>
+  </div>
+</section>
+
+<!-- CREDENTIALS -->
+<section class="view" data-view="credentials">
+  <h1 class="title" tabindex="-1">Credentials</h1>
+  <div class="creds">
+    <div class="panel"><div>
+      <h2>Certifications</h2>
+      <ul class="rows">
+        <li><b>CCNA</b><span>Self-paced, Mar 2024</span></li>
+        <li><b>CompTIA Security+</b><span>Self-paced, Jul 2024</span></li>
+        <li><b>CyberOps Associate</b><span>National Telecommunication Institute, Sep 2024</span></li>
+        <li><b>Introduction to the Threat Landscape</b><span>Fortinet Training Institute, Apr 2025</span></li>
+      </ul>
+      <h2 class="next">Education</h2>
+      <ul class="rows">
+        <li><b>BSc Computer Science, Artificial Intelligence</b><span>Mansoura University, 2022 to 2026</span></li>
+        <li><b>USAID Scholar</b><span>The American University in Cairo, School of Continuing Education</span></li>
+      </ul>
+    </div></div>
+    <div class="panel"><div>
+      <h2>Courses</h2>
+      <ul class="rows">
+        <li><b>CompTIA CySA+ coursework</b><span>Self-paced, Nov 2025</span></li>
+        <li><b>Convolutional Neural Networks</b><span>DeepLearning.AI: object detection, image segmentation, advanced CNN architectures</span></li>
+        <li><b>ML Engineering for Production (MLOps)</b><span>DeepLearning.AI: model deployment, data pipelines, scalable architecture</span></li>
+        <li><b>LangChain for LLM Application Development</b><span>DeepLearning.AI: prompt engineering, semantic search, RAG</span></li>
+        <li><b>API Development for AI Models (FastAPI)</b><span>Self-paced: serving models securely and efficiently</span></li>
+      </ul>
+    </div></div>
+    <div class="panel"><div>
+      <h2>Leadership and growth</h2>
+      <ul class="rows">
+        <li><b>Top 10 winner</b><span>Entrepreneurship Summit competition with E-youth Institute</span></li>
+        <li><b>AUC School of Continuing Education</b><span>100-hour Pre-Academic Course and English Hub course</span></li>
+        <li><b>Aspire: Leadership</b><span>Guiding teams, coaching, strategic planning</span></li>
+        <li><b>Aspire: Critical and Creative Thinking</b><span>Problem solving, decision making, innovation, personal style</span></li>
+        <li><b>Aspire: Employability Track</b><span>Discovering personality</span></li>
+        <li><b>Languages</b><span>Arabic, and English at C1 (IELTS)</span></li>
+      </ul>
+    </div></div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">
+  <div class="mail">
+    <a href="mailto:kamelabdalla606@gmail.com" id="addr">kamelabdalla606@gmail.com</a>
+    <button type="button" id="copy">Copy</button>
+    <button type="button" id="phone">Show phone</button>
+    <span id="phones"></span>
+  </div>
+  <div class="social">
+    <span class="muted">Damietta, Egypt</span>
+    <a href="https://github.com/kamelAbdAlla">GitHub</a>
+    <!-- TODO: replace with your full LinkedIn profile address -->
+    <a href="https://www.linkedin.com/in/kamel-abdalla-">LinkedIn</a>
+  </div>
+</div></footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
