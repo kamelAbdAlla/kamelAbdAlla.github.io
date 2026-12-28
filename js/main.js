@@ -1,30 +1,9 @@
 // Kamel Abdalla portfolio. Each nav item is one screen, chosen by the #hash.
-// Links ending in #soc or #ai open the home screen tailored for that role.
 (function () {
   function all(selector, root) {
     return Array.prototype.slice.call((root || document).querySelectorAll(selector));
   }
   var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  /* ---- role switch ---- */
-  var firstProject = { all: 'sentinel', soc: 'sentinel', ai: 'roadvision' };
-
-  function setLens(lens) {
-    document.body.dataset.lens = lens;
-    all('[data-set-lens]').forEach(function (b) {
-      b.setAttribute('aria-pressed', b.dataset.setLens === lens);
-    });
-    filter('all');
-    pick('projects', firstProject[lens]);
-  }
-
-  all('[data-set-lens]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var lens = b.dataset.setLens;
-      setLens(lens);
-      try { history.replaceState(null, '', '#' + (lens === 'all' ? 'home' : lens)); } catch (e) {}
-    });
-  });
 
   /* ---- experience and projects lists ---- */
   function pick(group, id) {
@@ -42,23 +21,8 @@
     });
   });
 
-  /* ---- project filter ---- */
-  function filter(kind) {
-    all('[data-filter]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.filter === kind); });
-    var buttons = all('[data-md="projects"] [data-pick]');
-    buttons.forEach(function (b) { b.hidden = kind !== 'all' && b.dataset.kind !== kind; });
-    var current = buttons.filter(function (b) { return b.getAttribute('aria-pressed') === 'true'; })[0];
-    if (!current || current.hidden) {
-      pick('projects', buttons.filter(function (b) { return !b.hidden; })[0].dataset.pick);
-    }
-  }
-  all('[data-filter]').forEach(function (b) {
-    b.addEventListener('click', function () { filter(b.dataset.filter); });
-  });
-
   /* ---- jump to a specific role or project ---- */
   function go(view, id) {
-    if (view === 'projects') { filter('all'); }
     if (id) pick(view, id);
     location.hash = view;
   }
@@ -114,12 +78,21 @@
     });
   });
 
-  /* ---- OnyxNode alert walkthrough ---- */
-  var tabs = all('[role="tab"]');
+  /* ---- OnyxNode: sections and the alert walkthrough ---- */
+  var tabs = all('.arch [role="tab"]');
   var stages = all('.stage');
-  var steps = document.querySelector('.steps');
   var play = document.getElementById('play');
   var current = 0, timer = null, autoplayed = false;
+
+  function section(name) {
+    all('[data-sub]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.sub === name); });
+    all('[data-subview]').forEach(function (v) { v.classList.toggle('on', v.dataset.subview === name); });
+    if (name !== 'arch') stop();
+    else if (!autoplayed && !calm) { autoplayed = true; start(); }
+  }
+  all('[data-sub]').forEach(function (b) {
+    b.addEventListener('click', function () { section(b.dataset.sub); });
+  });
 
   function select(i) {
     current = i;
@@ -129,7 +102,6 @@
       t.classList.toggle('done', n < i);
     });
     stages.forEach(function (s, n) { s.classList.toggle('on', n === i); });
-    steps.style.setProperty('--p', i / (tabs.length - 1));
   }
   function stop() {
     clearTimeout(timer);
@@ -201,7 +173,6 @@
   /* ---- views ---- */
   function show(moveFocus) {
     var name = location.hash.slice(1) || 'home';
-    if (name === 'soc' || name === 'ai') { setLens(name); name = 'home'; }
     if (!document.querySelector('.view[data-view="' + name + '"]')) name = 'home';
     all('.view').forEach(function (v) {
       var on = v.dataset.view === name;
@@ -214,13 +185,12 @@
     });
     window.scrollTo(0, 0);
     if (name !== 'onyxnode') stop();
-    else if (!autoplayed && !calm) { autoplayed = true; start(); }
   }
 
-  setLens('all');
   pick('experience', 'itlegend');
-  filter('all');
+  pick('projects', 'sentinel');
   select(0);
+  section('story');
   showProof(all('[data-proof]').filter(function (b) { return b.textContent === 'Python'; })[0]);
   show(false);
   window.addEventListener('hashchange', function () { show(true); });

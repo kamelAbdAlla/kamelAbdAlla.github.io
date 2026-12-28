@@ -4,26 +4,26 @@ A static site. No build step and nothing to install.
 
     index.html      the six views: Home, OnyxNode, Experience, Projects, Skills, Credentials
     css/style.css   colors and layout
-    js/main.js      views, role switch, project filter, skill proof, alert walkthrough, contact
+    js/main.js      views, project and role lists, skill proof, alert walkthrough, contact
     assets/         logo, tab icon, fonts (with their licenses)
-
-## Links to send recruiters
-    https://kamelabdalla.github.io/#soc   opens tailored for security roles
-    https://kamelabdalla.github.io/#ai    opens tailored for AI roles
 
 ## Phone number
 It appears after a visitor clicks "Show phone" and goes away with "Hide phone". To remove it
 completely, delete the `phone` button in `index.html` and the block that uses it in `js/main.js`.
 Anyone who reads the code of a public repository can still see it until you do.
 
-## Before you deploy
-Open `index.html`, search for `TODO` and put your full LinkedIn address on the line below it.
-
 ## Preview on your computer
     python -m http.server 8000
 Then open http://localhost:8000
 
-## Deploy to GitHub Pages
+## Update the live site
+Copy the new files over your folder, then run:
+
+        git add -A
+        git commit -m "Update portfolio"
+        git push
+
+## First deploy to GitHub Pages
 1. On GitHub, create an empty public repository named `kamelAbdAlla.github.io` (no README).
 2. Open a terminal in this folder and run:
 
